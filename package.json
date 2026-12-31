@@ -32,7 +32,7 @@
     "express": "^4.22.2",
     "express-async-handler": "^1.2.0",
     "jsonwebtoken": "^9.0.0",
-    "mongoose": "^9.13.4"
+    "mongoose": "^9.13.5"
   },
   "overrides": {
     "qs": "^6.17.1",
